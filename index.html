@@ -8,37 +8,40 @@
 
 :root{--ink:#f4f6fa;--muted:#b6c3d7;--orange:#d4af37;--line:#34435b}body{background:radial-gradient(ellipse at 90% 48%,#233653,transparent 65%),#0b1529}aside{background:#0d192d;border-color:var(--line)}.avatar{background:#23334c;border:2px solid #d4af37;color:#e6c66c}.profile h2,.card h2,.link{color:#e6c66c}.social a,nav a:hover,nav a.active{background:#26354c}.button{background:#d4af37;color:#0b1529;font-weight:700}.tools,.card{background:#16243b;border-color:#34435b}.tools small{color:#e6c66c}.chip{background:#24344c;border-color:#40516b;color:#f4f6fa}.icon{color:#0b1529}.mock{background:#0c192e;border-color:#40516b}.mockbar{background:#26354c;color:#e6c66c}.mockbody{background:linear-gradient(130deg,#101d33,#30415b);color:#e6c66c}.rows div{border-color:#34435b}.quote{background:#24344c}.wave{width:100%;max-height:85px;color:#d4af37}.card:hover{box-shadow:0 12px 25px #0004}.hero h1{color:#f4f6fa}.card h2 .icon{flex-shrink:0}a:focus-visible{outline:2px solid #e6c66c;outline-offset:4px}.project{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:450px){.project{grid-template-columns:1fr}}
 
-body {
-    background: #0b1529;
-    color: #f4f6fa;
-}
-aside {
-    background: #0d192d;
-}
-.tools, .card {
-    background: #16243b;
-}
-:root {
-    --ink: #f4f6fa;
-    --muted: #c1cbd9;
-    --orange: #ffda55;
-}
-.button, .icon {
-    background: #ffda55;
-    color: #14253e;
-}
-.hero h1, .profile h2, .card h2 {
-    color: #f4f6fa;
-}
-.hero h1 em, .wave {
-    color: #ffda55;
-}
-.link, .tools small, .mockbar, .mockbody {
-    color: #f4f6fa;
-}
+/* Navy and sunshine yellow palette */
 :root{--orange:#ffda55;--line:#39475c;--muted:#c1cbd9}
-body{background:radial-gradient(ellipse at 95% 0%,#ffda551c,transparent 45%),radial-gradient(ellipse at 90% 65%,#233653,transparent 65%),#ffda55}
+body{background:radial-gradient(ellipse at 95% 0%,#ffda551c,transparent 45%),radial-gradient(ellipse at 90% 65%,#233653,transparent 65%),#0b1529}
 .avatar{border-color:#ffda55;color:#ffda55}.profile h2,.card h2,.link,.tools small,.mockbar,.mockbody{color:#ffe58a}.button{background:#ffda55;color:#0b1529}.button:hover{background:#ffe58a}.wave{color:#ffda55}.hero h1{color:#f4f6fa}.hero h1 em{font-style:normal;color:#ffda55}nav a.active{background:#ffda5518;border-left:3px solid #ffda55}nav a:hover{background:#ffda5518}.card:hover{border-color:#ffda5580}.chip{border-color:#ffda5533}.icon{background:#ffda55;color:#0b1529}a:focus-visible{outline-color:#ffda55}
+/* Golden Sunrise palette — edit these six colors to customize */
+:root {
+  --page: #F7E49E;
+  --sidebar: #F7CB86;
+  --card: #FFFDF5;
+  --orange: #01A8C4;
+  --ink: #2C629D;
+  --muted: #506477;
+  --line: #D9C991;
+}
+body { background: var(--page); color: var(--ink); }
+aside { background: var(--sidebar); border-color: var(--line); }
+.avatar { background: var(--card); border-color: var(--orange); color: var(--ink); }
+.profile h2, .card h2, .link, .tools small, .mockbar, .mockbody, .hero h1 { color: var(--ink); }
+.hero h1 em { font-style: normal; color: #08778C; }
+.social a, nav a:hover, nav a.active { background: var(--card); }
+nav a.active { border-left: 3px solid var(--orange); }
+nav span, .rows span { color: #08778C; }
+.button, .icon { background: var(--orange); color: #102B40; }
+.button:hover { background: #8DDAE5; }
+.tools, .card { background: var(--card); border-color: var(--line); }
+.chip { background: #F0F8F8; border-color: #ABCCD2; color: var(--ink); }
+.mock { background: var(--card); border-color: #ABCCD2; }
+.mockbar { background: #C4DFDE; }
+.mockbody { background: linear-gradient(130deg, var(--page), #C4DFDE); }
+.rows div { border-color: var(--line); }
+.quote { background: #F0F8F8; }
+.wave { color: var(--orange); }
+.card:hover { border-color: var(--orange); box-shadow: 0 12px 25px #2C629D20; }
+a:focus-visible { outline-color: #08778C; }
 </style></head><body>
 <aside><div class="profile"><div class="avatar" aria-label="Profile photo placeholder">EG</div><!-- Replace the avatar div with <img class="avatar" src="profile.jpg" alt="Profile photo"> after uploading your photo. --><h2>Edj Of Glory</h2><small>VA Project Manager · Creative Editor</small></div><div class="social"><a href="#contact" aria-label="Contact">✉</a></div><nav><a class="active" href="#home"><span>⌂</span>Home</a><a href="#projects"><span>▣</span>Projects</a><a href="#services"><span>◇</span>Services</a><a href="#skills"><span>✦</span>Skills</a><a href="#credentials"><span>☆</span>Credentials</a><a href="#testimonials"><span>♫</span>Voice &amp; Dubbing</a><a href="#about"><span>○</span>About</a><a href="#contact"><span>✉</span>Contact</a></nav></aside>
 <main id="home"><header class="hero"><div><h1>Organize. Create. <em>Elevate.</em></h1><p>VA Project Manager · Voice Editor · Video Editor · Short Film Dubber<br>Bringing structure to projects and creativity to every frame and voice.</p></div><a class="button" href="#contact">Get in touch ↗</a></header>
